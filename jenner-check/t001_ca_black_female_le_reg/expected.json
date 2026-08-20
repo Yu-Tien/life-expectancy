@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T13:55:00Z",
+  "_captured_run_id": "r_db1156786ed24536b0301e9a8145df84",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 60 rows from DATALINES.",
+    "NOTE: Wrote WORK.LE_DATA (60 rows, 8 columns).",
+    "NOTE: PROC REG data=le_data",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
