@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ca_black_female_le_reg",
+  "source_file": "code/01_Analyze-life-expectancy.sas",
+  "source_blob_sha": "ff205d2c1fcdd65154e5b75c0a8bbabafd0b1357",
+  "source_commit": "488187b61c55696f636a793f0f34396e0bff0fda",
+  "notes": "PROC REG regression of life expectancy on year for California/black/Female, matching the script's WHERE filter exactly. PROC IMPORT of data/Life-expectancy-by-state-long.csv from a hardcoded Windows path was replaced with an inline DATALINES block: all 45 real California/black/Female rows from that CSV (the exact rows the WHERE clause selects), plus 15 other real rows from the same file for a realistic multi-group dataset. The ODS-to-PNG block (also a hardcoded Windows path) was dropped since this bundle validates the regression output, not image export; the underlying proc reg plots(only)=fitplot call is kept."
+}
